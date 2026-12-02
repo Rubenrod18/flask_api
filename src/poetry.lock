@@ -1086,14 +1086,14 @@ test = ["Faker (==2.0.0)", "backports.zoneinfo ; python_version < \"3.9\"", "bli
 
 [[package]]
 name = "flask-security-too"
-version = "5.9.1"
+version = "5.9.3"
 description = "Quickly add security features to your Flask application."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "flask_security_too-5.9.1-py3-none-any.whl", hash = "sha256:77b6b3a48eb2936ae7395a6340211fc323ef3d0221ff6363fca54fc0b5c2b394"},
-    {file = "flask_security_too-5.9.1.tar.gz", hash = "sha256:3e4eed39037061efaec370705d81687d30e5a26641944bc08d3524db9ba505e8"},
+    {file = "flask_security_too-5.9.3-py3-none-any.whl", hash = "sha256:47278d68126c9dbbf9fb149cd29445fb0b77d5242332f74834e7086780630679"},
+    {file = "flask_security_too-5.9.3.tar.gz", hash = "sha256:d58c57dd7f2ed85cfff3aa2a7f6491a9ee56327a0a5a02397120ff1041d2aaa0"},
 ]
 
 [package.dependencies]
@@ -1107,7 +1107,7 @@ markupsafe = ">=2.1.0"
 wtforms = ">=3.2.1"
 
 [package.extras]
-babel = ["babel (>=2.17.0)", "flask_babel (>=4.0.0)", "humanize (>=4.12.0)"]
+babel = ["babel (>=2.17.0)", "flask_babel (>=4.0.0)"]
 common = ["argon2_cffi (>=25.1.0)", "bcrypt (>=4.3.0)", "flask_mail (>=0.10.0)", "nh3 (>=0.2.15)"]
 fsqla = ["flask_sqlalchemy (>=3.1.1)", "sqlalchemy (>=2.0.41)"]
 mfa = ["cryptography (>=46.0.7)", "phonenumberslite (>=8.13.11)", "qrcode (>=8.2)", "webauthn (>=2.8.0)"]
@@ -3149,4 +3149,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<4"
-content-hash = "ba08df277b371b88f58ae5dd32d48615f6afd2dfcc63b831346ea474400670a8"
+content-hash = "634460903c51b8bc0c2d6817ccf43b4f236516dab64edb1ca56e3fb1aa5e0aa9"
