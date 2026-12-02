@@ -1583,20 +1583,18 @@ zookeeper = ["kazoo (==2.11.0)"]
 
 [[package]]
 name = "libpass"
-version = "1.9.4"
-description = "Fork of passlib, a comprehensive password hashing framework supporting over 30 schemes"
+version = "1.9.5.post0"
+description = "Alias for passlib"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "libpass-1.9.4-py3-none-any.whl", hash = "sha256:a608621af2d7d64579957988fac287f230f88792c83a2d0f895afb05ee429489"},
-    {file = "libpass-1.9.4.tar.gz", hash = "sha256:4ff9a5ebf51aad1e8164453bc29c4a06926cf175a9501d87205612ba247f3cbd"},
+    {file = "libpass-1.9.5.post0-py3-none-any.whl", hash = "sha256:763515f2563f59611697266bdffb7a891a4063fb3c11619c65679b59ac2bb6d1"},
+    {file = "libpass-1.9.5.post0.tar.gz", hash = "sha256:7bf9897875443c782f4eb41903d98350619a25d42e96506c9763661a83607631"},
 ]
 
-[package.extras]
-argon2 = ["argon2-cffi (>=18.2.0)"]
-bcrypt = ["bcrypt (>=3.1.0)"]
-totp = ["cryptography (>=43.0.1)"]
+[package.dependencies]
+passlib = "1.9.5"
 
 [[package]]
 name = "lxml"
@@ -2097,6 +2095,23 @@ files = [
     {file = "packaging-26.4-py3-none-any.whl", hash = "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"},
     {file = "packaging-26.4.tar.gz", hash = "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"},
 ]
+
+[[package]]
+name = "passlib"
+version = "1.9.5"
+description = "Comprehensive password hashing framework supporting over 30 schemes"
+optional = false
+python-versions = ">=3.11"
+groups = ["main"]
+files = [
+    {file = "passlib-1.9.5-py3-none-any.whl", hash = "sha256:c9dac9b4c56322a2b386f8d7d5d2f5056a20ed21c491a7ff24f0b2747f57c28e"},
+    {file = "passlib-1.9.5.tar.gz", hash = "sha256:15d39a9b2044a86f341a2e443170e4e9a6d71fe0266fe28b91032a8ca723f8aa"},
+]
+
+[package.extras]
+argon2 = ["argon2-cffi (>=18.2.0)"]
+bcrypt = ["bcrypt (>=3.1.0)"]
+totp = ["cryptography (>=43.0.1)"]
 
 [[package]]
 name = "platformdirs"
