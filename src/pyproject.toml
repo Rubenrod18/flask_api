@@ -46,7 +46,7 @@ pytest = "^9.2.0"
 pytest-xdist = "^3.8.0"
 sqlalchemy-utils = "^0.43.0"
 pre-commit = "^4.7.0"
-pylint = "^4.1.4"
+pylint = "^4.2.1"
 
 [tool.poetry]
 package-mode = false
